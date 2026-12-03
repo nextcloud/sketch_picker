@@ -3,6 +3,7 @@ OC.L10N.register(
     {
     "Error saving image" : "Opslaan van afbeelding mislukt",
     "Unsaved changes" : "Niet opgeslagen veranderingen",
+    "Drop changes" : "Wijzigingen verwerpen",
     "Cancel" : "Annuleren",
     "Name" : "Naam",
     "Save as" : "Opslaan als",

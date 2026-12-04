@@ -20,7 +20,7 @@ OC.L10N.register(
     "Post sketch" : "Skizze senden",
     "Save as" : "Speichern als",
     "Back" : "Zurück",
-    "Loading …" : "Lade …",
+    "Loading …" : "Lade …",
     "Reset" : "Zurücksetzen",
     "All changes will be lost." : "Alle Änderungen gehen verloren.",
     "Are you sure you want to continue?" : "Sind Sie sich sicher, dass Sie fortsetzen wollen?",

@@ -13,6 +13,7 @@ OC.L10N.register(
     "All changes will be lost." : "Alle aanpassingen zullen verloren gaan.",
     "Are you sure you want to continue?" : "Weet je zeker dat je wilt doorgaan?",
     "Continue" : "Doorgaan",
+    "Undo" : "Ongedaan maken",
     "Show original image" : "Toon originele afbeelding",
     "Zoom in" : "Inzoomen",
     "Zoom out" : "Uitzoomen",

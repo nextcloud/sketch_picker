@@ -102,7 +102,7 @@ OC.L10N.register(
     "Quality" : "Kvalitet",
     "Saved image size (width x height)" : "Størrelse på gemt billede (bredde x højde)",
     "Note that the selected crop area is lower than the applied resize which might cause quality decrease" : "Bemærk, at det valgte beskæringsområde er mindre end den anvendte størrelsesændring, hvilket kan forringe kvaliteten",
-    "Actual size (100%)" : "Faktisk størrelse (100 %)",
+    "Actual size (100%)" : "Faktisk størrelse (100%)",
     "Fit size" : "Tilpas størrelse"
 },
 "nplurals=2; plural=(n != 1);");

@@ -3,10 +3,12 @@ OC.L10N.register(
     {
     "Cancel" : "Poništi",
     "Name" : "Ime",
+    "Back" : "Nazad",
     "Loading …" : "Učitavanje...",
     "Reset" : "Resetuj",
     "Undo" : "Opozovi",
     "Value" : "Vrednost",
+    "Image" : "Slika",
     "Line" : "Linija",
     "Text" : "Tekst"
 },

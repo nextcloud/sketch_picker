@@ -5,6 +5,7 @@ OC.L10N.register(
     "Cancel" : "Atcelt",
     "Name" : "Nosaukums",
     "Save as" : "Saglabāt kā",
+    "Back" : "Atpakaļ",
     "Loading …" : "Ielādē…",
     "Reset" : "Atiestatīt",
     "Continue" : "Turpināt",

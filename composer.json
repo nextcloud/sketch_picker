@@ -16,12 +16,12 @@
 		"test:unit": "phpunit --config tests/phpunit.xml"
 	},
 	"require": {
-		"php": ">=8.1.0",
+		"php": "^8.2",
         "bamarni/composer-bin-plugin": "^1.9"
 	},
 	"require-dev": {
 		"nextcloud/coding-standard": "^1.1",
-		"nextcloud/ocp": "dev-master",
+		"nextcloud/ocp": "dev-stable33",
 		"phpunit/phpunit": "^9.5"
 	},
     "config": {
@@ -29,7 +29,7 @@
             "bamarni/composer-bin-plugin": true
         },
 		"platform": {
-			"php": "8.3"
+			"php": "8.2"
 		}
     },
 	"extra": {

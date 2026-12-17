@@ -23,6 +23,8 @@ import { registerWidget, registerCustomPickerElement, NcCustomPickerRenderResult
 import { linkTo } from '@nextcloud/router'
 import { getRequestToken } from '@nextcloud/auth'
 
+import '@nextcloud/dialogs/style.css'
+
 __webpack_nonce__ = btoa(getRequestToken()) // eslint-disable-line
 __webpack_public_path__ = linkTo('sketch_picker', 'js/') // eslint-disable-line
 

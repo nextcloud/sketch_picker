@@ -1,6 +1,6 @@
 {
 	"name": "sketch_picker",
-	"version": "0.0.1",
+	"version": "3.0.0",
 	"description": "Text templates",
 	"main": "index.js",
 	"directories": {

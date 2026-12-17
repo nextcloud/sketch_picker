@@ -6,6 +6,17 @@ and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
 
+## [3.0.0] - 2026-12-17
+
+### Breaking changes
+
+- Drop support for Nextcloud 30–32 (require Nextcloud 33–36) and PHP 8.1 (require PHP ^8.2) @lukasdotcom [#72](https://github.com/nextcloud/sketch_picker/pull/72)
+
+### Changed
+
+- Update dependencies, workflows, Node/npm engines, and support Nextcloud 36 @lukasdotcom [#72](https://github.com/nextcloud/sketch_picker/pull/72)
+- Add release relay job @AndyScherzinger [#71](https://github.com/nextcloud/sketch_picker/pull/71)
+
 ## 2.5.0 – 2026-07-21
 
 ### Changed

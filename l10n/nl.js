@@ -27,7 +27,7 @@ OC.L10N.register(
     "Continue" : "Doorgaan",
     "Undo" : "Ongedaan maken",
     "Redo" : "Opnieuw uitvoeren",
-    "Show original image" : "Originele afbeelding tonen",
+    "Show original image" : "Originele afbeelding weergeven",
     "Zoom in" : "Inzoomen",
     "Zoom out" : "Uitzoomen",
     "Toggle zoom menu" : "Zoommenu in-/uitschakelen",

@@ -21,7 +21,7 @@ OC.L10N.register(
     "Save as" : "Opslaan als",
     "Back" : "Terug",
     "Loading …" : "Laden …",
-    "Reset" : "Herstellen",
+    "Reset" : "Terugzetten",
     "All changes will be lost." : "Alle aanpassingen zullen verloren gaan.",
     "Are you sure you want to continue?" : "Weet je zeker dat je wilt doorgaan?",
     "Continue" : "Doorgaan",
@@ -101,7 +101,7 @@ OC.L10N.register(
     "Name is required." : "Naam is verplicht.",
     "Quality" : "Kwaliteit",
     "Saved image size (width x height)" : "Grootte van opgeslagen afbeelding (breedte x hoogte)",
-    "Note that the selected crop area is lower than the applied resize which might cause quality decrease" : "Let op: het geselecteerde bijsnijgebied is kleiner dan het gekozen formaat, wat de kwaliteit kan verminderen",
+    "Note that the selected crop area is lower than the applied resize which might cause quality decrease" : "Let op: het geselecteerde bijsnijgebied is kleiner dan het geselecteerde formaat, wat de kwaliteit kan verminderen",
     "Actual size (100%)" : "Ware grootte (100%)",
     "Fit size" : "Passend maken"
 },

@@ -26,7 +26,7 @@ OC.L10N.register(
     "Are you sure you want to continue?" : "آیا مطمئن هستید که می‌خواهید ادامه دهید؟",
     "Continue" : "ادامه",
     "Undo" : "واگرد",
-    "Redo" : "بازگردانی",
+    "Redo" : "انجام دوباره",
     "Show original image" : "نمایش تصویر اصلی",
     "Zoom in" : "بزرگ‌نمایی",
     "Zoom out" : "کوچک‌نمایی",

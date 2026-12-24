@@ -3,9 +3,11 @@ OC.L10N.register(
     {
     "Cancel" : "Cancel",
     "Name" : "Ime",
+    "Back" : "Nazad",
     "Reset" : "Poništi",
     "Continue" : "Nastavi",
     "Value" : "Vrijednost",
+    "Image" : "Slika",
     "Line" : "Linija",
     "Text" : "Tekst",
     "Size" : "Veličina"

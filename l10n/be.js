@@ -21,6 +21,7 @@ OC.L10N.register(
     "Blur" : "Размытасць",
     "Brightness" : "Яркасць",
     "Value" : "Значэнне",
+    "Image" : "Выява",
     "Importing …" : "Імпарт …",
     "+ Add image" : "+ Дадаць выдарыс",
     "Line" : "Лінія",

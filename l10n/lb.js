@@ -3,11 +3,13 @@ OC.L10N.register(
     {
     "Cancel" : "Cancel",
     "Name" : "Numm",
+    "Back" : "Zréck",
     "Reset" : "Zeréck setzen",
     "Continue" : "Weider",
     "Filters" : "Filteren",
     "Custom" : "Individualiséier",
     "Value" : "Wäert",
+    "Image" : "Bild",
     "Text" : "Text",
     "Size" : "Gréisst"
 },

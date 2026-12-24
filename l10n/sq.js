@@ -11,6 +11,7 @@ OC.L10N.register(
     "Redo" : "Ribëj",
     "Custom" : "E përshtatur",
     "Value" : "Vlerë ",
+    "Image" : "Imazh",
     "Line" : "Vijë",
     "Text" : "Tekst",
     "Size" : "Madhësi",

@@ -9,6 +9,7 @@ OC.L10N.register(
     "Undo" : "Deshacer",
     "Custom" : "Personalizado",
     "Value" : "Valor",
+    "Image" : "Imagen",
     "Line" : "Linea",
     "Text" : "Texto",
     "Size" : "Tamaño",

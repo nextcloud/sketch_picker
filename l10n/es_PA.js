@@ -4,10 +4,12 @@ OC.L10N.register(
     "Unsaved changes" : "Cambios no guardados",
     "Cancel" : "Cancel",
     "Name" : "Nombre",
+    "Back" : "Atrás",
     "Reset" : "Restablecer",
     "Continue" : "Continuar",
     "Undo" : "Deshacer",
     "Custom" : "Personalizado",
+    "Image" : "Imagen",
     "Text" : "Texto",
     "Size" : "Tamaño",
     "Position" : "Posición"

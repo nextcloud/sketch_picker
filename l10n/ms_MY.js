@@ -8,6 +8,8 @@ OC.L10N.register(
     "Filters" : "Penapis",
     "Custom" : "Tersuai",
     "Value" : "Nilai",
+    "Image" : "Imej",
+    "Text" : "Teks",
     "Size" : "Saiz"
 },
 "nplurals=1; plural=0;");

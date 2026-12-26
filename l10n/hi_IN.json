@@ -6,6 +6,8 @@
     "Filters" : "फ़िल्टर",
     "Custom" : "कस्टम",
     "Value" : "मूल्य",
+    "Image" : "छवि",
+    "Text" : "टेक्स्ट",
     "Size" : "आकार"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }

@@ -1,9 +1,12 @@
 { "translations": {
     "Unsaved changes" : "Onbewaarde veranderinge",
     "Cancel" : "Cancel",
+    "Name" : "Naam",
+    "Back" : "Terug",
     "Reset" : "Herstel",
     "Continue" : "Gaan voort",
     "Custom" : "Eie",
+    "Image" : "Beeld",
     "Text" : "Teks",
     "Position" : "Posisie"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"

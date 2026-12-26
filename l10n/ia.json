@@ -1,0 +1,12 @@
+{ "translations": {
+    "Cancel" : "Cancel",
+    "Name" : "Nomine",
+    "Back" : "Retro",
+    "Reset" : "Re-fixar",
+    "Undo" : "Disfacer",
+    "Custom" : "Personalisate",
+    "Image" : "Imagine",
+    "Text" : "Texto",
+    "Size" : "Dimension"
+},"pluralForm" :"nplurals=2; plural=(n != 1);"
+}

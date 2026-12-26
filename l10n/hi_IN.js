@@ -8,6 +8,8 @@ OC.L10N.register(
     "Filters" : "फ़िल्टर",
     "Custom" : "कस्टम",
     "Value" : "मूल्य",
+    "Image" : "छवि",
+    "Text" : "टेक्स्ट",
     "Size" : "आकार"
 },
 "nplurals=2; plural=(n != 1);");

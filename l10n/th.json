@@ -1,15 +1,24 @@
 { "translations": {
+    "Unsaved changes" : "มีการเปลี่ยนแปลงที่ยังไม่ได้บันทึก",
     "Cancel" : "Cancel",
     "Name" : "ชื่อ",
     "Back" : "ย้อนกลับ",
+    "Loading …" : "กำลังโหลด …",
     "Reset" : "รีเซ็ต",
     "Continue" : "ดำเนินการต่อ",
     "Undo" : "เลิกทำ",
+    "Redo" : "ทำซ้ำ",
+    "Zoom in" : "ซูมเข้า",
+    "Zoom out" : "ซูมออก",
+    "Filters" : "ตัวกรอง",
     "Custom" : "กำหนดเอง",
     "Blur" : "เบลอ",
+    "Value" : "ค่า",
     "Image" : "รูปภาพ",
+    "Line" : "แผนภูมิเส้น",
     "Text" : "ข้อความ",
     "Size" : "ขนาด",
-    "Position" : "ตำแหน่ง"
+    "Position" : "ตำแหน่ง",
+    "Name is required." : "จำเป็นต้องระบุชื่อ"
 },"pluralForm" :"nplurals=1; plural=0;"
 }

@@ -7,6 +7,7 @@ OC.L10N.register(
     "Back" : "In segus",
     "Loading …" : "Carrigamentu …",
     "Reset" : "Riprìstinu",
+    "Continue" : "Continue",
     "Zoom in" : "Ammània",
     "Custom" : "Personaliza",
     "Image" : "Immàgine",

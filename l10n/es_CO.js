@@ -6,6 +6,7 @@ OC.L10N.register(
     "Name" : "Nombre",
     "Back" : "Atrás",
     "Reset" : "Reiniciar",
+    "Continue" : "Continue",
     "Undo" : "Deshacer",
     "Custom" : "Personalizado",
     "Value" : "Valor",

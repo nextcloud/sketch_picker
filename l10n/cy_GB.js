@@ -4,6 +4,7 @@ OC.L10N.register(
     "Cancel" : "Cancel",
     "Name" : "Enw",
     "Back" : "Nôl",
+    "Continue" : "Continue",
     "Undo" : "Dadwneud",
     "Custom" : "Cyfaddas",
     "Image" : "Delwedd",

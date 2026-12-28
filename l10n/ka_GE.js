@@ -5,6 +5,7 @@ OC.L10N.register(
     "Cancel" : "Cancel",
     "Name" : "სახელი",
     "Reset" : "საწყის მდოგმარეობაში დაბრუნება",
+    "Continue" : "Continue",
     "Undo" : "დაბრუნება",
     "Custom" : "ინდივიდუალური",
     "Text" : "ტექსტი",

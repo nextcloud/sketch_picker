@@ -13,7 +13,7 @@ OC.L10N.register(
     "Loading sketch" : "Läser in skiss",
     "Choose a file to draw a sketch on" : "Välj en fil att rita en skiss på",
     "Failed to save image" : "Det gick inte att spara bilden",
-    "Unknown Sketch Picker API error" : "Okänt API-fel i Skissväljaren",
+    "Unknown Sketch Picker API error" : "Okänt API-fel i skissväljaren",
     "Open from Files" : "Öppna från Filer",
     "Open recently seen sketch" : "Öppna nyligen visad skiss",
     "Name" : "Namn",
@@ -101,8 +101,8 @@ OC.L10N.register(
     "Name is required." : "Namn måste anges.",
     "Quality" : "Kvalitet",
     "Saved image size (width x height)" : "Sparad bildstorlek (bredd x höjd)",
-    "Note that the selected crop area is lower than the applied resize which might cause quality decrease" : "Observera att det valda beskärningsområdet är mindre än den valda storleken, vilket kan försämra kvaliteten",
+    "Note that the selected crop area is lower than the applied resize which might cause quality decrease" : "Observera att det valda beskärningsområdet är mindre än den nya storleken, vilket kan försämra kvaliteten",
     "Actual size (100%)" : "Faktisk storlek (100 %)",
-    "Fit size" : "Anpassa till ytan"
+    "Fit size" : "Anpassa storleken"
 },
 "nplurals=2; plural=(n != 1);");

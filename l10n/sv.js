@@ -8,7 +8,7 @@ OC.L10N.register(
     "Error saving image" : "Det gick inte att spara bilden",
     "Really?" : "Verkligen?",
     "Unsaved changes" : "Osparade ändringar",
-    "Drop changes" : "Kassera ändringar",
+    "Drop changes" : "Förkasta ändringar",
     "Cancel" : "Avbryt",
     "Loading sketch" : "Läser in skiss",
     "Choose a file to draw a sketch on" : "Välj en fil att rita en skiss på",
@@ -75,7 +75,7 @@ OC.L10N.register(
     "Width in pixels" : "Bredd i pixlar",
     "Height in pixels" : "Höjd i pixlar",
     "Toggle ratio lock" : "Lås eller lås upp bildförhållandet",
-    "Reset to original image size" : "Återställ till originalbildstorlek",
+    "Reset to original image size" : "Återställ till bildens ursprungliga storlek",
     "Rotate" : "Rotera",
     "Text" : "Text",
     "Text spacing" : "Textavstånd",
@@ -102,7 +102,7 @@ OC.L10N.register(
     "Quality" : "Kvalitet",
     "Saved image size (width x height)" : "Sparad bildstorlek (bredd x höjd)",
     "Note that the selected crop area is lower than the applied resize which might cause quality decrease" : "Observera att det valda beskärningsområdet är mindre än den nya storleken, vilket kan försämra kvaliteten",
-    "Actual size (100%)" : "Faktisk storlek (100 %)",
+    "Actual size (100%)" : "Originalstorlek (100 %)",
     "Fit size" : "Anpassa storleken"
 },
 "nplurals=2; plural=(n != 1);");
